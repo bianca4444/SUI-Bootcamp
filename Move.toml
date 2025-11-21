@@ -1,0 +1,8 @@
+[package]
+name = "my-counter-project"
+version = "0.0.1"
+edition = "2024.beta"
+
+
+[addresses]
+counter = "0xcb565f6cc2406d540bd0719c984960784b800e0570f7f693f98cd0f74380d68d"
